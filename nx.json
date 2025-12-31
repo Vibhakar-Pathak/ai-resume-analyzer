@@ -29,7 +29,12 @@
           "buildDepsName": "build-deps",
           "watchDepsName": "watch-deps"
         }
-      }
+      },
+      "exclude": [
+        "libs/resume-analyzer/ai/*",
+        "libs/resume-analyzer/graphql/*",
+        "libs/resume-analyzer/utils/*"
+      ]
     },
     {
       "plugin": "@nx/next/plugin",
@@ -58,6 +63,19 @@
       "plugin": "@nx/jest/plugin",
       "options": {
         "targetName": "test"
+      }
+    },
+    {
+      "plugin": "@nx/js/typescript",
+      "include": [
+        "libs/resume-analyzer/ai/*",
+        "libs/resume-analyzer/graphql/*",
+        "libs/resume-analyzer/utils/*"
+      ],
+      "options": {
+        "typecheck": {
+          "targetName": "typecheck"
+        }
       }
     }
   ],

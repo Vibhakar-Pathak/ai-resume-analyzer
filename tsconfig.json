@@ -8,6 +8,15 @@
     },
     {
       "path": "./apps/resume-analyzer"
+    },
+    {
+      "path": "./libs/resume-analyzer/ai"
+    },
+    {
+      "path": "./libs/resume-analyzer/graphql"
+    },
+    {
+      "path": "./libs/resume-analyzer/utils"
     }
   ]
 }
