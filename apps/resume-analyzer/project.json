@@ -1,0 +1,7 @@
+{
+  "targets": {
+    "typecheck": {
+      "command": "tsc -p apps/resume-analyzer/tsconfig.json --noEmit"
+    }
+  }
+}
