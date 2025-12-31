@@ -1,0 +1,31 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/resume-analyzer-e2e"
+    },
+    {
+      "path": "./apps/resume-analyzer"
+    },
+    {
+      "path": "./libs/resume-analyzer/ai"
+    },
+    {
+      "path": "./libs/resume-analyzer/graphql"
+    },
+    {
+      "path": "./libs/resume-analyzer/utils"
+    },
+    {
+      "path": "./libs/shared/utils"
+    },
+    {
+      "path": "./libs/shared/types"
+    },
+    {
+      "path": "./libs/shared/ui"
+    }
+  ]
+}

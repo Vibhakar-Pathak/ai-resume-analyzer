@@ -1,0 +1,21 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/resume-analyzer/src",
+  "targets": {
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc -p apps/resume-analyzer/tsconfig.json --noEmit"
+      }
+    },
+    "test": {
+      "executor": "@nx/jest:jest",
+      "outputs": ["{workspaceRoot}/coverage/apps/resume-analyzer"],
+      "options": {
+        "jestConfig": "apps/resume-analyzer/jest.config.cts",
+        "passWithNoTests": true
+      }
+    }
+  }
+}
