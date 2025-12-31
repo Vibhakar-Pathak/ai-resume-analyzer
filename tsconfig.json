@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/resume-analyzer-e2e"
+    },
+    {
+      "path": "./apps/resume-analyzer"
+    }
+  ]
+}
