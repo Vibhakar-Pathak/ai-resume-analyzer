@@ -1,7 +1,5 @@
 import { Metadata } from 'next';
 
-/** * Metadata is essential for the Lighthouse SEO score.
- */
 export const metadata: Metadata = {
   title: 'AI Resume Analyzer | Optimize Your Career',
   description: 'Analyze and improve your resume using advanced AI logic.',
