@@ -30,8 +30,7 @@
     "src/**/*.js",
     "src/**/*.jsx",
     "../../apps/resume-analyzer/.next/types/**/*.ts",
-    "../../dist/apps/resume-analyzer/.next/types/**/*.ts",
-    "next-env.d.ts"
+    "../../dist/apps/resume-analyzer/.next/types/**/*.ts"
   ],
   "exclude": [
     "out-tsc",
