@@ -1,11 +1,12 @@
 const nextJest = require('next/jest.js');
 
 const createJestConfig = nextJest({
-  dir: './',
+  // Point this to the actual app folder relative to workspace root
+  dir: 'apps/resume-analyzer',
 });
 
 const config = {
-  displayName: '@ai-resume-analyzer/resume-analyzer',
+  displayName: 'resume-analyzer',
   preset: '../../jest.preset.js',
   transform: {
     '^(?!.*\\.(js|jsx|ts|tsx|css|json)$)': '@nx/react/plugins/jest',

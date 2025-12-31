@@ -3,3 +3,5 @@
 npx nx affected -t lint --uncommitted --fix --parallel=3 --outputStyle=static
 
 npx nx affected -t typecheck --uncommitted --parallel=3 --outputStyle=static
+
+npx nx affected -t test --parallel=3 --uncommitted --passWithNoTests --outputStyle=static
