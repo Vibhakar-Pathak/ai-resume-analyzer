@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+
+npx nx affected -t lint --uncommitted --fix --parallel=3 --outputStyle=static
+
+npx nx affected -t typecheck --uncommitted --parallel=3 --outputStyle=static
