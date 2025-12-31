@@ -12,7 +12,7 @@ try {
 
   // Regex: type/AIRESANA-number-description
   const branchRegex =
-    /^(chore|feat|fix|refactor|docs|style|perf)\/TestAIRESANA-\d+-[a-z0-9-]+$/;
+    /^(chore|feat|fix|refactor|docs|style|perf)\/AIRESANA-\d+-[a-z0-9-]+$/;
 
   if (!branchRegex.test(branchName)) {
     console.error(
