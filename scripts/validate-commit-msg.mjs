@@ -16,7 +16,7 @@ const validTypes = [
   'style',
 ].sort();
 
-let validScopes = ['workspace'];
+let validScopes = ['adrs', 'requirements', 'workspace'];
 try {
   const projectsJson = execSync('npx nx show projects --json', {
     encoding: 'utf-8',
