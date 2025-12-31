@@ -33,7 +33,9 @@
       "exclude": [
         "libs/resume-analyzer/ai/*",
         "libs/resume-analyzer/graphql/*",
-        "libs/resume-analyzer/utils/*"
+        "libs/resume-analyzer/utils/*",
+        "libs/shared/utils/*",
+        "libs/shared/types/*"
       ]
     },
     {
@@ -70,7 +72,9 @@
       "include": [
         "libs/resume-analyzer/ai/*",
         "libs/resume-analyzer/graphql/*",
-        "libs/resume-analyzer/utils/*"
+        "libs/resume-analyzer/utils/*",
+        "libs/shared/utils/*",
+        "libs/shared/types/*"
       ],
       "options": {
         "typecheck": {
@@ -89,6 +93,11 @@
       "application": {
         "style": "css",
         "linter": "eslint"
+      }
+    },
+    "@nx/react": {
+      "library": {
+        "unitTestRunner": "jest"
       }
     }
   }

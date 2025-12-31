@@ -17,6 +17,15 @@
     },
     {
       "path": "./libs/resume-analyzer/utils"
+    },
+    {
+      "path": "./libs/shared/utils"
+    },
+    {
+      "path": "./libs/shared/types"
+    },
+    {
+      "path": "./libs/shared/ui"
     }
   ]
 }
